@@ -46,7 +46,7 @@ Based in Madrid, Spain · Open to international relocation · Spanish (native) �
 
 ### Featured Projects
 
-- **[F.R.I.D.A.Y Bot](https://github.com/DCastellanos4/F.R.I.D.A.Y-bot)** *(in development)*: self-hosted personal AI assistant controlled through WhatsApp, running on Oracle Cloud. Multi-provider LLM tool calling (Groq, OpenAI, Ollama), hybrid RAG, MCP servers, persistent memory and automated briefings. Built on a hexagonal architecture with **Node.js, Redis, BullMQ and SQLite**, with a GitHub Actions CI/CD pipeline and automated quality gates over a ~800-test suite.
+- **[ferralith](https://github.com/DCastellanos4/ferralith)** *(in development)*: self-hosted personal AI assistant controlled through WhatsApp, running on Oracle Cloud. Multi-provider LLM tool calling (Groq, OpenAI, Ollama), hybrid RAG, MCP servers, persistent memory and automated briefings. Built on a hexagonal architecture with **Node.js, Redis, BullMQ and SQLite**, with a GitHub Actions CI/CD pipeline and automated quality gates over a ~800-test suite.
 
 - **[Enlace Mental](https://github.com/DCastellanos4/enlace-mental)**: my DAW final project. A real-time multiplayer word game where players try to think of the same word. Built with **React 19, Node.js, Socket.io and SQLite**, with JWT authentication, near-match detection (Levenshtein distance) and Docker Compose + Nginx deployment. *Public cloud demo coming soon.*
 
