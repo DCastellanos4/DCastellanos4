@@ -48,7 +48,7 @@ Based in Madrid, Spain · Open to international relocation · Spanish (native) �
 
 - **[ferralith](https://github.com/DCastellanos4/ferralith)** *(in development)*: self-hosted personal AI assistant controlled through WhatsApp, running on Oracle Cloud. Multi-provider LLM tool calling (Groq, OpenAI, Ollama), hybrid RAG, MCP servers, persistent memory and automated briefings. Built on a hexagonal architecture with **Node.js, Redis, BullMQ and SQLite**, with a GitHub Actions CI/CD pipeline and automated quality gates over a ~800-test suite.
 
-- **[Enlace Mental](https://github.com/DCastellanos4/enlace-mental)**: my DAW final project. A real-time multiplayer word game where players try to think of the same word. Built with **React 19, Node.js, Socket.io and SQLite**, with JWT authentication, near-match detection (Levenshtein distance) and Docker Compose + Nginx deployment. *Public cloud demo coming soon.*
+- **[Enlace Mental](https://github.com/DCastellanos4/enlace-mental)** ([Live Demo](https://enlace-mental-nine.vercel.app) · [Docs](https://dcastellanos4.github.io/enlace-mental/)): real-time multiplayer word-convergence game built with **React 19, Node.js, Socket.IO and SQLite**, featuring JWT auth, server-authoritative timers, Levenshtein near-match detection, solo Demo Bot and Docker Compose + Nginx deployment.
 
 ---
 
@@ -56,7 +56,6 @@ Based in Madrid, Spain · Open to international relocation · Spanish (native) �
 
 - Master in Full Stack Development & Cloud Architectures (Tajamar Tech, 2026-2027)
 - Preparing AWS Developer Associate, Azure Developer Associate, Power Platform Developer and GitHub Agentic AI Developer certifications
-- Deploying a public demo of Enlace Mental on the cloud
 
 ---
 
