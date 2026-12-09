@@ -1,26 +1,79 @@
-# David Castellanos
+# Hi there, I'm David Castellanos 👋
 
-**Full-Stack & Cloud Engineer** — Madrid, Spain. EU citizen, relocating to Northern Europe in Summer 2027.
+### Full Stack Developer & Multicloud | Former QA Automation Engineer
 
-I build production systems and ship them: my own AI assistant runs 24/7 on Oracle Cloud behind a gated CI/CD pipeline and a 1,700+ test suite. Before writing features, I spent seven months breaking enterprise software on purpose as a QA Automation Engineer for El Corte Inglés and Mango, so everything I ship is tested first.
+I build cloud-hosted applications with **Node.js, .NET and Java** on the backend and **React and Angular** on the frontend. I started in QA automation on enterprise retail platforms, so I care about clean architecture, automated pipelines and shipping software that is tested before it reaches production.
 
-### Featured work
+Based in Madrid, Spain · Open to international relocation · Spanish (native) · English (B2)
 
-- **[Ferralith](https://github.com/DCastellanos4/ferralith)** — self-hosted personal AI assistant on Oracle Cloud. Hexagonal architecture, multi-provider LLM tool calling (Groq, OpenAI, Ollama), hybrid RAG over a personal knowledge graph, MCP servers, multi-tenant isolation, OpenTelemetry + Grafana. [Docs](https://dcastellanos4.github.io/ferralith/)
-- **[Enlace Mental](https://github.com/DCastellanos4/enlace-mental)** — real-time multiplayer word game. React 19, Node.js, Socket.IO, JWT auth, server-authoritative rounds, Levenshtein near-match scoring, Docker Compose + Nginx. [Live demo](https://enlace-mental-nine.vercel.app)
-- **[GoatedWear](https://goatedwear.es)** — e-commerce storefront for a sportswear brand: catalog, inventory and conversion-focused design in production.
+<div align="center">
+  <a href="https://dcastellanos4.github.io/">
+    <img src="https://img.shields.io/badge/VISIT_PORTFOLIO-209cee?style=for-the-badge&labelColor=212529" alt="Portfolio ">
+  </a>
+</div>
+<br>
+<div align="center">
+  <a href="https://dcastellanos4.github.io/docs/CV%20David%20Castellanos%20-%20English.pdf">
+    <img src="https://img.shields.io/badge/View_Curriculum_Vitae-202327?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume">
+  </a>
+</div>
+<br>
+<div align="center">
+  <a href="https://linkedin.com/in/david-castellanos-lopez">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+ 
+</div>
 
-### Stack
+---
 
-TypeScript · Node.js · Python · C# / .NET · Java · React · Angular · Docker · PostgreSQL · Oracle Cloud · AWS · Azure · GitHub Actions · Jenkins
+### Tech Stack
 
-**Testing & performance:** Playwright, Karate DSL, JMeter, Gatling, SonarQube
-**Applied AI:** LLM tool calling, RAG, MCP, agent loops, evals
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,ts,react,angular,tailwind,java,spring,postgres,redis,aws,azure,docker,githubactions,git,github,supabase,linux&theme=dark" />
+</p>
+
+- **Backend:** Node.js, Express, C#, .NET / ASP.NET Core, Java, Spring Boot, WebSockets (Socket.io)
+- **Frontend:** React, Angular, Vue.js, TypeScript, JavaScript, Tailwind CSS
+- **Data:** PostgreSQL, SQL Server, SQLite, Redis
+- **Cloud & DevOps:** Oracle Cloud, Docker, Nginx, Linux, GitHub Actions, Jenkins, GitLab CI
+- **AI:** LLM integration (Groq, OpenAI, Ollama), RAG, Model Context Protocol (MCP)
+- **Testing:** Playwright, Karate DSL, Cucumber, JMeter, Gatling, SonarQube
+
+**Currently learning:** AWS and Microsoft Azure (certification track).
+
+---
+
+### Featured Projects
+
+- **[ferralith](https://github.com/DCastellanos4/ferralith)** *(in development)*: self-hosted personal AI assistant controlled through WhatsApp, running on Oracle Cloud. Multi-provider LLM tool calling (Groq, OpenAI, Ollama), hybrid RAG, MCP servers, persistent memory and automated briefings. Built on a hexagonal architecture with **Node.js, Redis, BullMQ and SQLite**, with a GitHub Actions CI/CD pipeline and automated quality gates over a ~800-test suite.
+
+- **[Enlace Mental](https://github.com/DCastellanos4/enlace-mental)** ([Live Demo](https://enlace-mental-nine.vercel.app) · [Docs](https://dcastellanos4.github.io/enlace-mental/)): real-time multiplayer word-convergence game built with **React 19, Node.js, Socket.IO and SQLite**, featuring JWT auth, server-authoritative timers, Levenshtein near-match detection, solo Demo Bot and Docker Compose + Nginx deployment.
+
+---
+
+### What I'm working on
+
+- Master in Full Stack Development & Cloud Architectures (Tajamar Tech, 2026-2027)
+- Preparing AWS Developer Associate, Azure Developer Associate, Power Platform Developer and GitHub Agentic AI Developer certifications
+
+---
 
 ### Background
 
-- QA Automation Engineer, Tantin Solutions (2026): API regression suites in Karate DSL for El Corte Inglés microservices; POS validation for Mango; load testing with JMeter and Gatling; Jenkins/Groovy and GitLab pipelines.
-- MSc-level specialization in Full-Stack Development & Cloud Architectures, Tajamar Tech (2026-2027).
-- Higher National Diploma (EQF 5) in Web Application Development, IES Domenico Scarlatti.
+Before moving into full stack development, I worked as a **QA Automation Engineer** on El Corte Inglés and Mango projects: API regression with Karate DSL, load testing with JMeter and Gatling, and Jenkins pipelines. That experience shapes how I write code today: test early, automate the pipeline, keep the architecture clean.
 
-[Portfolio](https://dcastellanos4.github.io/) · [LinkedIn](https://linkedin.com/in/david-castellanos-lopez) · [CV](https://dcastellanos4.github.io/docs/CV%20David%20Castellanos%20-%20English.pdf)
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DCastellanos4/DCastellanos4/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake Animation" />
+</p>
+
+<div align="center">
+    <p>Let's connect and build something amazing together!</p>
+    <a href="https://dcastellanos4.github.io/">
+        <img src="https://img.shields.io/badge/🌐_Personal_Website-dcastellanos4.github.io-success?style=flat&logo=github" alt="Web Personal">
+    </a>
+</div>
