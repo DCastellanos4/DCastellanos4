@@ -41,7 +41,7 @@ Madrid, Spain · **EU Citizen (Spain, no visa sponsorship required)** · Relocat
 
 - **[Ferralith](https://github.com/DCastellanos4/ferralith)** ([Docs](https://dcastellanos4.github.io/ferralith/)) — Self-hosted personal AI assistant running 24/7 on **Oracle Cloud** under PM2. Hexagonal architecture in **Node.js**, multi-provider LLM tool calling (**OpenAI, Groq, Ollama**), hybrid RAG over a multi-tenant **SQLite** knowledge graph, five **MCP** servers, optional **Redis / BullMQ** durable queue, OpenTelemetry + Prometheus/Grafana observability, and a gated **GitHub Actions** CI/CD pipeline.
 - **[Enlace Mental](https://github.com/DCastellanos4/enlace-mental)** ([Live Demo](https://enlace-mental-nine.vercel.app) · [Docs](https://dcastellanos4.github.io/enlace-mental/)) — Real-time multiplayer word-convergence game built with **React 19, Node.js, Socket.IO, and SQLite**. Features stateless **JWT** auth, server-authoritative round timers, NFD-normalized **Levenshtein** near-match scoring, solo Demo Bot, and **Docker Compose + Nginx** deployment.
-- **[GoatedWear](https://goatedwear.es)** — Live production e-commerce storefront for a sportswear brand: full catalog, inventory management, and conversion-focused web infrastructure.
+- **[GoatedWear](https://goatedwear.es)** ([Architecture](https://dcastellanos4.github.io/goatedwear/)) — Live production e-commerce storefront deployed on **Cloudflare Pages**, featuring 30-chunk catalog sharding, off-main-thread Web Worker decoding, PWA caching, and edge security headers.
 
 ---
 
